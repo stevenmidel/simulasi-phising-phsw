@@ -1,8 +1,8 @@
 <?php
 
 $host = "mysql";
-$user = "absensi";
-$pass = "absensi123";
+$user = "root";
+$pass = "root123";
 $db   = "simulasi_phising";
 
 $conn = new mysqli($host, $user, $pass, $db);
